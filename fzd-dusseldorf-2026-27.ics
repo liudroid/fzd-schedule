@@ -1,0 +1,393 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TeleAgent//FZD Borussia Duesseldorf 2026-27 Schedule//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:樊振东·杜塞尔多夫 2026-27 德甲/欧冠赛程
+X-WR-CALDESC:德国乒乓球甲级联赛（TTBL）2026-27赛季杜塞尔多
+ 夫俱乐部常规赛全部22轮，以及欧冠（ETTU Champions League）
+ 1/8决赛两个回合。樊振东2026年7月由萨尔布吕肯转会杜塞
+ 尔多夫，已结束场次附比分（常规赛目前10连胜领跑）。
+ 时间按UTC写入，导入后自动显示为本地时间（含北京时
+ 间）。数据源：杜塞尔多夫俱乐部官网、TTBL官网、Reservi
+ x售票系统、fzd1.com，生成于2026-12-17。德甲Final4季后赛及
+ 欧冠1/4决赛起赛程待官方确定；德国杯已于8月29日1/8决
+ 赛出局，未纳入本日历。
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:fzd-bor-202627-r01@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20260818T163000Z
+DTEND:20260818T190000Z
+SUMMARY:杜塞尔多夫 @ 巴特洪堡
+LOCATION:巴特洪堡（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第1轮 · 客场\n杜塞尔
+ 多夫 @ 巴特洪堡\n樊振东出战\n北京时间：2026年8月19日 00
+ :30（周三）\n德国时间：2026年8月18日（Di）18:30 CEST\n场馆
+ ：巴特洪堡（德国）\n结果：巴特洪堡 0:3 杜塞尔多夫（
+ 杜塞尔多夫客场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r02@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20260822T180000Z
+DTEND:20260822T203000Z
+SUMMARY:杜塞尔多夫 vs 柯尼西斯霍芬
+LOCATION:Mitsubishi Electric Halle，杜塞尔多夫
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第2轮 · 主场\n杜塞尔
+ 多夫 vs 柯尼西斯霍芬\n樊振东出战\n北京时间：2026年8月2
+ 3日 02:00（周日）\n德国时间：2026年8月22日（Sa）20:00 CEST\
+ n场馆：Mitsubishi Electric Halle，杜塞尔多夫\n结果：杜塞尔
+ 多夫 3:1 柯尼西斯霍芬（杜塞尔多夫主场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r03@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20260826T163000Z
+DTEND:20260826T190000Z
+SUMMARY:杜塞尔多夫 @ 云达不来梅
+LOCATION:不来梅（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第3轮 · 客场\n杜塞尔
+ 多夫 @ 云达不来梅\n樊振东出战\n北京时间：2026年8月27日
+  00:30（周四）\n德国时间：2026年8月26日（Mi）18:30 CEST\n场
+ 馆：不来梅（德国）\n结果：云达不来梅 0:3 杜塞尔多夫
+ （杜塞尔多夫客场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r04@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20260905T110000Z
+DTEND:20260905T133000Z
+SUMMARY:杜塞尔多夫 vs 贝格诺伊施塔特
+LOCATION:ARAG CenterCourt，杜塞尔多夫
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第4轮 · 主场\n杜塞尔
+ 多夫 vs 贝格诺伊施塔特\n樊振东出战\n北京时间：2026年9
+ 月5日 19:00（周六）\n德国时间：2026年9月5日（Sa）13:00 CES
+ T\n场馆：ARAG CenterCourt，杜塞尔多夫\n结果：杜塞尔多夫 3
+ :1 贝格诺伊施塔特（杜塞尔多夫主场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r05@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20260922T170000Z
+DTEND:20260922T193000Z
+SUMMARY:杜塞尔多夫 @ 米尔豪森
+LOCATION:米尔豪森（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第5轮 · 客场\n杜塞尔
+ 多夫 @ 米尔豪森\n樊振东未出战\n北京时间：2026年9月23日
+  01:00（周三）\n德国时间：2026年9月22日（Di）19:00 CEST\n场
+ 馆：米尔豪森（德国）\n结果：米尔豪森 0:3 杜塞尔多夫
+ （杜塞尔多夫客场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r06@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20260927T120000Z
+DTEND:20260927T143000Z
+SUMMARY:杜塞尔多夫 vs 多特蒙德
+LOCATION:CASTELLO Düsseldorf，杜塞尔多夫
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第6轮 · 主场\n杜塞尔
+ 多夫 vs 多特蒙德\n樊振东出战\n北京时间：2026年9月27日 2
+ 0:00（周日）\n德国时间：2026年9月27日（So）14:00 CEST\n场
+ 馆：CASTELLO Düsseldorf，杜塞尔多夫\n结果：杜塞尔多夫 3:1
+  多特蒙德（杜塞尔多夫主场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r07@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20261109T180000Z
+DTEND:20261109T203000Z
+SUMMARY:杜塞尔多夫 @ 格伦曹
+LOCATION:格伦曹（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第7轮 · 客场\n杜塞尔
+ 多夫 @ 格伦曹\n樊振东未出战\n北京时间：2026年11月10日 0
+ 2:00（周二）\n德国时间：2026年11月9日（Mo）19:00 CET\n场馆
+ ：格伦曹（德国）\n结果：格伦曹 2:3 杜塞尔多夫（杜塞
+ 尔多夫客场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-ecl16-h@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20261112T183000Z
+DTEND:20261112T210000Z
+SUMMARY:【欧冠】杜塞尔多夫 @ 蓬图瓦兹-塞尔吉
+LOCATION:蓬图瓦兹（法国）
+DESCRIPTION:欧冠（ETTU Champions League）2026-27 · 1/8决赛首回合 
+ · 客场\n杜塞尔多夫 @ 蓬图瓦兹-塞尔吉\n樊振东未出战\n
+ 北京时间：2026年11月13日 02:30（周五）\n德国时间：2026年
+ 11月12日（Do）19:30 CET\n场馆：蓬图瓦兹（法国）\n结果：
+ 蓬图瓦兹-塞尔吉 1:3 杜塞尔多夫（杜塞尔多夫客场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r08@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20261115T130000Z
+DTEND:20261115T153000Z
+SUMMARY:杜塞尔多夫 vs 格伦韦特尔斯巴赫
+LOCATION:ARAG CenterCourt，杜塞尔多夫
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第8轮 · 主场\n杜塞尔
+ 多夫 vs 格伦韦特尔斯巴赫\n樊振东出战\n北京时间：2026
+ 年11月15日 21:00（周日）\n德国时间：2026年11月15日（So）1
+ 4:00 CET\n场馆：ARAG CenterCourt，杜塞尔多夫\n结果：杜塞尔
+ 多夫 3:0 格伦韦特尔斯巴赫（杜塞尔多夫主场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r09@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20261122T143000Z
+DTEND:20261122T170000Z
+SUMMARY:杜塞尔多夫 @ 萨尔布吕肯
+LOCATION:萨尔布吕肯（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第9轮 · 客场\n杜塞尔
+ 多夫 @ 萨尔布吕肯\n樊振东出战\n北京时间：2026年11月22
+ 日 22:30（周日）\n德国时间：2026年11月22日（So）15:30 CET\n
+ 场馆：萨尔布吕肯（德国）\n结果：萨尔布吕肯 1:3 杜塞
+ 尔多夫（杜塞尔多夫客场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r10@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20261213T163000Z
+DTEND:20261213T190000Z
+SUMMARY:杜塞尔多夫 @ 富尔达
+LOCATION:Hubtex-Arena，富尔达（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第10轮 · 客场\n杜塞尔
+ 多夫 @ 富尔达\n樊振东未出战（官方出场名单：凯尔贝里
+ 、贾哈、奥恰洛夫、李永胤、孟庆宇）\n北京时间：2026
+ 年12月14日 00:30（周一）\n德国时间：2026年12月13日（So）1
+ 7:30 CET\n场馆：Hubtex-Arena，富尔达（德国）\n结果：富尔
+ 达 1:3 杜塞尔多夫（杜塞尔多夫客场胜）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-ecl16-r@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20261218T180000Z
+DTEND:20261218T203000Z
+SUMMARY:【欧冠】杜塞尔多夫 vs 蓬图瓦兹-塞尔吉
+LOCATION:ARAG CenterCourt，杜塞尔多夫
+DESCRIPTION:欧冠（ETTU Champions League）2026-27 · 1/8决赛次回合 
+ · 主场\n杜塞尔多夫 vs 蓬图瓦兹-塞尔吉\n樊振东出战（
+ 已确认 · 新赛季欧冠首秀）\n北京时间：2026年12月19日 02
+ :00（周六）\n德国时间：2026年12月18日（Fr）19:00 CET\n场馆
+ ：ARAG CenterCourt，杜塞尔多夫\n首回合客场 3:1 领先，此役
+ 晋级即进 1/4 决赛
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r11@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20261220T130000Z
+DTEND:20261220T153000Z
+SUMMARY:杜塞尔多夫 vs 奥克森豪森
+LOCATION:Hessenhalle，Alsfeld（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第11轮 · 主场\n杜塞尔
+ 多夫 vs 奥克森豪森\n樊振东出战（已确认）\n北京时间：
+ 2026年12月20日 21:00（周日）\n德国时间：2026年12月20日（So
+ ）14:00 CET\n场馆：Hessenhalle，Alsfeld（德国）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r12@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270105T180000Z
+DTEND:20270105T203000Z
+SUMMARY:杜塞尔多夫 vs 巴特洪堡
+LOCATION:ARAG CenterCourt，杜塞尔多夫
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第12轮 · 主场\n杜塞尔
+ 多夫 vs 巴特洪堡\n樊振东出战（已确认）\n北京时间：202
+ 7年1月6日 02:00（周三）\n德国时间：2027年1月5日（Di）19:0
+ 0 CET\n场馆：ARAG CenterCourt，杜塞尔多夫
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r13@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270108T183000Z
+DTEND:20270108T210000Z
+SUMMARY:杜塞尔多夫 @ 贝格诺伊施塔特
+LOCATION:贝格诺伊施塔特（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第13轮 · 客场\n杜塞尔
+ 多夫 @ 贝格诺伊施塔特\n樊振东出战与否待俱乐部确认\n
+ 北京时间：2027年1月9日 02:30（周六）\n德国时间：2027年1
+ 月8日（Fr）19:30 CET\n场馆：贝格诺伊施塔特（德国）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r14@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270116T120000Z
+DTEND:20270116T143000Z
+SUMMARY:杜塞尔多夫 vs 富尔达
+LOCATION:CASTELLO Düsseldorf，杜塞尔多夫
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第14轮 · 主场\n杜塞尔
+ 多夫 vs 富尔达\n樊振东出战（已确认）\n北京时间：2027
+ 年1月16日 20:00（周六）\n德国时间：2027年1月16日（Sa）13:
+ 00 CET\n场馆：CASTELLO Düsseldorf，杜塞尔多夫
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r15@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270207T150000Z
+DTEND:20270207T173000Z
+SUMMARY:杜塞尔多夫 vs 格伦曹
+LOCATION:ARAG CenterCourt，杜塞尔多夫
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第15轮 · 主场\n杜塞尔
+ 多夫 vs 格伦曹\n樊振东出战（已确认）\n北京时间：2027
+ 年2月7日 23:00（周日）\n德国时间：2027年2月7日（So）16:00
+  CET\n场馆：ARAG CenterCourt，杜塞尔多夫\n本场已由原定 14:0
+ 0 改期至 16:00（Reservix 官方售票页标注）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r16@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270211T170000Z
+DTEND:20270211T193000Z
+SUMMARY:杜塞尔多夫 @ 奥克森豪森
+LOCATION:奥克森豪森（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第16轮 · 客场\n杜塞尔
+ 多夫 @ 奥克森豪森\n樊振东出战与否待俱乐部确认\n北京
+ 时间：2027年2月12日 01:00（周五）\n德国时间：2027年2月11
+ 日（Do）18:00 CET\n场馆：奥克森豪森（德国）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r17@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270214T130000Z
+DTEND:20270214T153000Z
+SUMMARY:杜塞尔多夫 vs 萨尔布吕肯
+LOCATION:Kampa-Halle，Minden（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第17轮 · 主场\n杜塞尔
+ 多夫 vs 萨尔布吕肯\n樊振东出战（已确认）\n北京时间：
+ 2027年2月14日 21:00（周日）\n德国时间：2027年2月14日（So
+ ）14:00 CET\n场馆：Kampa-Halle，Minden（德国）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r18@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270304T180000Z
+DTEND:20270304T203000Z
+SUMMARY:杜塞尔多夫 vs 米尔豪森
+LOCATION:ARAG CenterCourt，杜塞尔多夫
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第18轮 · 主场\n杜塞尔
+ 多夫 vs 米尔豪森\n樊振东出战与否待俱乐部确认\n北京时
+ 间：2027年3月5日 02:00（周五）\n德国时间：2027年3月4日（
+ Do）19:00 CET\n场馆：ARAG CenterCourt，杜塞尔多夫
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r19@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270316T173000Z
+DTEND:20270316T200000Z
+SUMMARY:杜塞尔多夫 @ 多特蒙德
+LOCATION:多特蒙德（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第19轮 · 客场\n杜塞尔
+ 多夫 @ 多特蒙德\n樊振东出战与否待俱乐部确认\n北京时
+ 间：2027年3月17日 01:30（周三）\n德国时间：2027年3月16日
+ （Di）18:30 CET\n场馆：多特蒙德（德国）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r20@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270325T180000Z
+DTEND:20270325T203000Z
+SUMMARY:杜塞尔多夫 @ 格伦韦特尔斯巴赫
+LOCATION:格伦韦特尔斯巴赫（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第20轮 · 客场\n杜塞尔
+ 多夫 @ 格伦韦特尔斯巴赫\n樊振东出战与否待俱乐部确认
+ \n北京时间：2027年3月26日 02:00（周五）\n德国时间：2027
+ 年3月25日（Do）19:00 CET\n场馆：格伦韦特尔斯巴赫（德国
+ ）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r21@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270407T170000Z
+DTEND:20270407T193000Z
+SUMMARY:杜塞尔多夫 vs 云达不来梅
+LOCATION:ARAG CenterCourt，杜塞尔多夫
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第21轮 · 主场\n杜塞尔
+ 多夫 vs 云达不来梅\n樊振东出战与否待俱乐部确认\n北京
+ 时间：2027年4月8日 01:00（周四）\n德国时间：2027年4月7日
+ （Mi）19:00 CEST\n场馆：ARAG CenterCourt，杜塞尔多夫
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fzd-bor-202627-r22@teleagent
+DTSTAMP:20261217T080000Z
+DTSTART:20270411T120000Z
+DTEND:20270411T143000Z
+SUMMARY:杜塞尔多夫 @ 柯尼西斯霍芬
+LOCATION:柯尼西斯霍芬（德国）
+DESCRIPTION:德甲（TTBL）2026-27 常规赛 第22轮 · 客场\n杜塞尔
+ 多夫 @ 柯尼西斯霍芬\n樊振东出战与否待俱乐部确认\n北
+ 京时间：2027年4月11日 20:00（周日）\n德国时间：2027年4月
+ 11日（So）14:00 CEST\n场馆：柯尼西斯霍芬（德国）
+URL:https://www.borussia-duesseldorf.com/profis/spielplan/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
