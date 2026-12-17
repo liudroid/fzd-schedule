@@ -1,0 +1,34 @@
+name: Update schedule
+on:
+  schedule:
+    - cron: '30 8 * * *'   # 北京时间 16:30（Actions cron 可能有几分钟延迟）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-schedule
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run updater
+        run: python scripts/update_fzd.py
+      - name: Commit if changed
+        run: |
+          if [ -f .changed ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add fzd-dusseldorf-2026-27.ics changes.txt
+            git commit -m "$(head -n1 changes.txt)"
+            git push
+          else
+            echo "no changes - skip commit"
+          fi
